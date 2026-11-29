@@ -1,1 +1,2 @@
 This is my first Git assignment
+This line was added directly on GitHub
